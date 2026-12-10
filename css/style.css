@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body{
+    user-select: none;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    user-select: none;
+}
+header{
+    position: fixed;
+    width: 100%;
+    background: #EF4848;
+    height: 7vh;
+    align-items: center;
+    display: flex;
+    z-index: 10000;
+}
+nav{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    color: #fff;
+    font-family: "Bebas Neue", sans-serif;
+    padding: 30px;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    list-style: none;
+    cursor: pointer;
+     display: flex;
+    align-items: center;
+    transition: 250ms;
+}
+nav ul li img{
+    width: 38px;
+    transition: 250ms;
+}
+nav .center h1{
+    font-size: 40px;
+    cursor: pointer;
+}
+nav .left{
+    font-size: 32px;
+    justify-self: left;
+}
+nav ul{
+    gap: 33px;
+}
+
+nav .center{
+    justify-self: center;
+    transition: 250ms;
+}
+nav .right{
+    justify-self: end;
+}
+nav ul li:hover, nav .center:hover{
+    opacity: 0.6;
+}
+.hero{
+    height: 100vh;
+    /* background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    /* position: fixed; */
+    /* z-index: 2; */
+    top: 7vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    overflow: hidden;
+}
+.hero img{
+    width: 100%;
+    height: 93vh;
+    position: fixed;
+    object-fit: cover;
+    top: 7vh;
+    z-index: 1;
+}
+.hero h1{
+    font-family: "Bebas Neue";
+    color: #fff;
+    font-size: 96px;
+    user-select: none;
+    position: fixed;
+    z-index: 2;
+}
+.about{
+    background: #fff;
+    position: relative;
+    z-index: 3;
+    padding: 40px 40px 100px 40px;
+}
+.about h1{
+    color: #EF4848;
+    font-family: "Bebas Neue";
+    font-size: 70px;
+    font-weight: 400;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 159px;
+    margin-top: 45px;
+}
+.card{
+    width: 30%;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background: #f5f5f5;
+    border-radius: 16px;
+    padding: 20px;
+    align-items: center;
+    transition: 250ms;
+}
+.card:hover{
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.card h1{
+    color: #222;
+    font-size: 2.8rem;
+}
+.card p{
+    margin: 20px 0px 20px 0px;
+    font-family: "Bebas Neue";
+    font-size: 1.5rem;
+    width: 70%;
+}
+.card ul{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 13px;
+}
+.card ul li{
+    list-style: none;
+    font-size: 1rem;
+    width: 15%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: #EF4848;
+    color: #fff;
+    font-family: "Open sans";
+    font-weight: 600;
+    border-radius: 50px;
+}
+.projects{
+    background: #EF4848;
+    z-index: 3;
+    position: relative;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+}
+.projects h1{
+    font-family: "Bebas Neue";
+    font-size: 5rem;
+    color: #fff;
+    margin-bottom: 40px;
+    
+}
+.projects button{
+    width: 20%;
+    padding: 15px 0px 15px 0px;
+    font-size: 3rem;
+    font-family: "Bebas Neue";
+    color: #EF4848;
+    border: 0px;
+    background: #fff;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.projects button:hover{
+    background: #fff;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    font-family: "Bebas Neue";
+    position: relative;
+    z-index: 3;
+    background: #111418;
+    height: 350px;
+    justify-content: center;
+    padding: 40px;
+}
+footer .right{
+    float: right;
+    display: block;
+}
+footer h1{
+    font-size: 3.5rem;
+}
+footer a{
+    font-family: "Open sans";
+    font-size: 1.2rem;
+    color: #C6F135;
+    text-decoration: underline;
+    text-underline-offset: 25%;
+}
+footer ul{
+    display: flex;
+    gap: 25px;
+    position: relative;
+    bottom: 30px;
+    font-family: "Open sans";
+}
+footer ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    gap: 5px;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: 250ms;
+}
+footer ul li:hover{
+    opacity: 1;
+}
+footer ul li ing{
+    width: 100%;
+}
+footer hr{
+    color: rgba(255, 255, 255, 0.8);
+}
+footer .bottom{
+    margin-top: 25px;
+    font-size: 1.2rem;
+    font-family: "Open sans";
+}
+footer .bottom p{
+    color: rgba(255, 255, 255, 0.65);
+    font-weight: 600;
+}
+.mobile{
+    display: none;
+}
+
+/* Plus grand que 1920 */
+@media (min-width : 1920px){
+    .card ul li{
+        font-size: 1.1rem;
+    }
+}
+
+
+/* Plus petit que 1920 */
+@media (max-width : 1920px){
+    .card ul li{
+        width: 17%;
+    }
+     .card {
+        width: 40%;
+    }
+    .projects button{
+        width: 30%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width : 960px){
+    .mobile{
+        display: block;
+    }
+    .pc{
+        display: none;
+    }
+    nav .center h1{
+        font-size: 30px;
+    }
+}
