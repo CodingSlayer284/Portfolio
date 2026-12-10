@@ -12,7 +12,7 @@ mailLink.forEach(function(e){
 });
 githubLink.forEach(function(e){
     e.addEventListener("click", function(){
-       window.open("/");
+       window.open("https://github.com/CodingSlayer284");
     });
 });
 instaLink.forEach(function(e){
