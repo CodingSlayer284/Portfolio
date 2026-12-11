@@ -9,27 +9,7 @@
     <title>Otavio Jourdant - Développeur web</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="left pc">
-                <ul>
-                    <li class="project-link">Projets</li>
-                    <li class="about-link">À propos</li>
-                    <li class="contact-link">Contact</li>
-                </ul>
-            </div>
-            <div class="center">
-                <h1 onclick="window.location.href = '/'">Otavio Jourdant</h1>
-            </div>
-            <div class="right pc">
-                <ul>
-                    <li class="mail-link"><img src="img/Icon.svg" alt=""></li>
-                    <li class="github-link"><img src="img/Github.svg" alt=""></li>
-                    <li class="instagram-link"><img src="img/Instagram.svg" alt=""></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+    <div id="navbar"></div>
     <section class="hero">
         <img draggable="false" src="img/kayak.png" class="pc" alt="">
         <img draggable="false" src="img/kayak-mobile.jpg" class="mobile" alt="">
@@ -83,5 +63,13 @@
             <p>© 2026 Otavio Jourdant</p>
         </div>
     </footer>
+    <script>
+        fetch("/navbar.html")
+        .then(r => r.text())
+        .then(html => {
+            document.getElementById("navbar").innerHTML = html;
+            const page = location.pathname.split("/").pop() || "index.html";
+        });
+    </script>
 </body>
 </html>

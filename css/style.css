@@ -276,6 +276,9 @@ footer .bottom p{
     .projects button{
         width: 30%;
     }
+    nav ul li img{
+    width: 30px;
+}
 }
 
 /* MOBILE */
