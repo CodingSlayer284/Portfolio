@@ -15,6 +15,7 @@ function App(){
       <Route path="/about" element={<About />} />
       <Route path="/mail" element={<Mail />} />
       <Route path="/insta" element={<Insta />} />
+      <Route path="/contact" element={<Contact />} />
     </Routes>
   </Router>
   </>
