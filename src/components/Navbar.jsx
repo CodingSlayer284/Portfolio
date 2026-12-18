@@ -29,10 +29,10 @@ export function Navbar() {
     </label>
 
     <nav className="fullscreen-menu">
-        <a href="#accueil">Accueil</a>
-        <a href="#projets">Projets</a>
-        <a href="#contact">Contact</a>
-        <a href="#about">À propos</a>
+        <a href="/">Accueil</a>
+        <a href="/projects">Projets</a>
+        <a href="/contact">Contact</a>
+        <a href="/about">À propos</a>
     </nav>
             </div>
         </nav>
