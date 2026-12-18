@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 body{
     user-select: none;
+    background-color: #111418;
 }
 *{
     margin: 0;
@@ -288,7 +289,7 @@ footer .bottom p{
     flex-direction: column;
     justify-content: space-between;
     cursor: pointer;
-    bottom: 3px;
+    bottom: 2px;
 }
 
 .burger span {
@@ -385,6 +386,7 @@ footer .bottom p{
         text-align: center;
         font-size: 60px;
         position: absolute;
+        top: 50%;
     }
     .hero img{
         height: 100vh;
@@ -418,10 +420,17 @@ footer .bottom p{
         width: 100%;
         font-size: 40px;
     }
+    footer{
+        justify-content: inherit;
+        padding: 50px 20px 40px 20px;
+    }
     footer .right{
         float: none;
         position: absolute;
-        bottom: 20px;
+        bottom: 60px;
+    }
+    footer .right ul{
+        bottom: 0px;
     }
     footer .left{
         margin-bottom: 30px;
