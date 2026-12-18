@@ -401,6 +401,7 @@ footer .bottom p{
     .cards{
         display: flex;
         flex-direction: column;
+        gap: 50px;
     }
     .card{
         width: 100%;
@@ -410,6 +411,7 @@ footer .bottom p{
     }
     .card p{
         width: 90%;
+        text-align: justify;
     }
     .projects h1{
         text-align: center;
