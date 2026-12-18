@@ -288,6 +288,7 @@ footer .bottom p{
     flex-direction: column;
     justify-content: space-between;
     cursor: pointer;
+    bottom: 3px;
 }
 
 .burger span {
@@ -377,7 +378,7 @@ footer .bottom p{
         display: none;
     }
     nav .center h1{
-        font-size: 30px;
+        font-size: 35px;
         width: 200px;
     }
     .hero h1{
@@ -411,10 +412,11 @@ footer .bottom p{
     .projects h1{
         text-align: center;
         width: 100%;
-        font-size: 70px;
+        font-size: 60px;
     }
     .projects button{
         width: 100%;
+        font-size: 40px;
     }
     footer .right{
         float: none;
