@@ -2,6 +2,11 @@ import { Navbar } from "../components/Navbar"
 import "../App.css"
 
 export default function Home(){
+
+    const goGithub = () => {
+        window.open("https://github.com/CodingSlayer284");
+    }
+
     return(
         <>
         <Navbar/>
@@ -10,7 +15,7 @@ export default function Home(){
         <img draggable="false" src="img/kayak-mobile.jpg" className="mobile" alt="" />
         <h1>Développeur web et kayakiste</h1>
         </section>
-    <section className="about">
+    <section className="about" id="about">
         <h1>à propos</h1>
         <div className="cards">
             <div className="card">
@@ -37,9 +42,9 @@ export default function Home(){
     </section>
     <section className="projects">
         <h1>Mes Travaux</h1>
-        <button>Voir mes projets</button>
+        <button onClick={goGithub}>Voir mes projets</button>
     </section>
-    <footer>
+    <footer id="footer">
         <div>
 <div className="left">
             <h1>à vous de jouer</h1>
@@ -47,8 +52,8 @@ export default function Home(){
         </div>
         <div className="right">
             <ul>
-                <li className="github-link"><img src="img/Github(1).svg" alt="" />Github</li>
-                <li className="instagram-link"><img src="img/Instagram(1).svg" alt="" />Instagram</li>
+                <a className="pasS" href="/github"><li className="github-link"><img src="img/Github(1).svg" alt="" />Github</li></a>
+                <a className="pasS" href="/insta"><li className="instagram-link"><img src="img/Instagram(1).svg" alt="" />Instagram</li></a>
             </ul>
         </div>
         </div>
