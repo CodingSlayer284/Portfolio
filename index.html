@@ -1,75 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=mail" />
-    <link rel="stylesheet" href="css/style.css">
-    <script src="app.js" defer></script>
-    <title>Otavio Jourdant - Développeur web</title>
-</head>
-<body>
-    <div id="navbar"></div>
-    <section class="hero">
-        <img draggable="false" src="img/kayak.png" class="pc" alt="">
-        <img draggable="false" src="img/kayak-mobile.jpg" class="mobile" alt="">
-        <h1>Développeur web et kayakiste</h1>
-    </section>
-    <section class="about">
-        <h1>à propos</h1>
-        <div class="cards">
-            <div class="card">
-                <h1>Développement web</h1>
-                <p>Je conçois des sites web de a à z : du design figma jusqu'au code en HTML, CSS, JavaScript et React</p>
-                <ul class="billes">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JS</li>
-                    <li>ReactJs</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h1>Canoë Kayak</h1>
-                <p>Athlète de niveau N3 en kayak et canoë slalom au club de saint maurice de gourdans</p>
-                <ul class="billes">
-                    <li>KAYAK</li>
-                    <li>CANOË</li>
-                    <li>N3</li>
-                    <li>CKSMG</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    <section class="projects">
-        <h1>Mes Travaux</h1>
-        <button>Voir mes projets</button>
-    </section>
-    <footer>
-        <div>
-<div class="left">
-            <h1>à vous de jouer</h1>
-            <a target="_blank" href="mailto:otavio.jourdant@mail.com">otavio.jourdant@mail.com</a>
-        </div>
-        <div class="right">
-            <ul>
-                <li class="github-link"><img src="img/Github(1).svg" alt="">Github</li>
-                <li class="instagram-link"><img src="img/Instagram(1).svg" alt="">Instagram</li>
-            </ul>
-        </div>
-        </div>
-        
-        <hr>
-        <div class="bottom">
-            <p>© 2026 Otavio Jourdant</p>
-        </div>
-    </footer>
-    <script>
-        fetch("/navbar.html")
-        .then(r => r.text())
-        .then(html => {
-            document.getElementById("navbar").innerHTML = html;
-            const page = location.pathname.split("/").pop() || "index.html";
-        });
-    </script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

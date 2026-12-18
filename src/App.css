@@ -65,6 +65,10 @@ nav .right{
 nav ul li:hover, nav .center:hover{
     opacity: 0.6;
 }
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
 .hero{
     height: 100vh;
     /* background-position: center;
