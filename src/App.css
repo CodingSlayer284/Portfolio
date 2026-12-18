@@ -378,10 +378,14 @@ footer .bottom p{
     }
     nav .center h1{
         font-size: 30px;
+        width: 200px;
     }
     .hero h1{
         text-align: center;
         font-size: 60px;
+    }
+    .hero img{
+        height: 100vh;
     }
     .about{
         padding: 40px 15px 100px 15px;
