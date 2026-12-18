@@ -188,9 +188,11 @@ nav ul li:hover, nav .center:hover{
     background: #fff;
     border-radius: 16px;
     cursor: pointer;
+    transition: 250ms;
 }
 .projects button:hover{
-    background: #fff;
+    background: #ffffff53;
+    color: #fff;
 }
 footer{
     display: flex;
