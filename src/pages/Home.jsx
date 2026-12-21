@@ -20,12 +20,12 @@ export default function Home(){
         <div className="cards">
             <div className="card">
                 <h1>Développement web</h1>
-                <p>Je conçois des sites web de a à z : du design figma jusqu'au code en HTML, CSS, JavaScript et React</p>
+                <p>Je crée des sites de A à Z : design Figma, front (HTML, CSS, JS, React) et back-end Python</p>
                 <ul className="billes">
                     <li>HTML</li>
                     <li>CSS</li>
                     <li>JS</li>
-                    <li>ReactJs</li>
+                    <li>Python</li>
                 </ul>
             </div>
             <div className="card">
