@@ -12,7 +12,7 @@ export default function Home(){
         <Navbar/>
         <section className="hero">
         <img draggable="false" src="img/kayak.png" className="pc" alt="" />
-        <img draggable="false" src="img/kayak-mobile.jpg" className="mobile" alt="" />
+        <img draggable="false" src="img/kayak-mob.png" className="mobile" alt="" />
         <h1>Développeur web et kayakiste</h1>
         </section>
     <section className="about" id="about">
