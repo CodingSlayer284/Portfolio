@@ -56,7 +56,7 @@ nav .left a{
     font-size: 32px;
 }
 nav ul{
-    gap: 33px;
+    gap: 25px;
 }
 
 nav .center{
@@ -68,6 +68,10 @@ nav .right{
 }
 nav ul li:hover, nav .center:hover{
     opacity: 0.6;
+}
+nav .right li.mail-link img{
+    position: relative;
+    top: 3px;
 }
 nav a{
     color: #fff;
