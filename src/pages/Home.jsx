@@ -47,7 +47,7 @@ export default function Home(){
     <footer id="footer">
         <div>
 <div className="left">
-            <h1>à vous de jouer</h1>
+            <h1>Contactez-moi</h1>
             <a target="_blank" href="mailto:otavio.jourdant@mail.com">otavio.jourdant@mail.com</a>
         </div>
         <div className="right">
